@@ -271,7 +271,7 @@ def plot_api_usage_by_hour_of_day(buckets):
 # Main
 # -------------------------------
 if __name__ == "__main__":
-    file_path = "hmif_app_be_logs_1.log"
+    file_path = "hmif_app_be_logs_2.log"
     logs = load_logs(file_path)
 
     freq = count_endpoints(logs)
